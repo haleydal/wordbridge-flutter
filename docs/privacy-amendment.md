@@ -156,7 +156,7 @@ then publish the amendment and the new build together.
   profiles.
 - **App Review Notes: must be updated.** Where a build carries the iCloud
   Documents entitlement (`com.apple.developer.icloud-container-identifiers`,
-  container `iCloud.com.sheyaln.aac`), a reviewer will see a new capability on
+  container `iCloud.com.wordbridgeaac.app`), a reviewer will see a new capability on
   an app whose listing says nothing leaves the device. State plainly: backups
   go to the user's own iCloud container, opt-in at setup, no server of ours.
 - **The folder destination needs no entitlement.** It is

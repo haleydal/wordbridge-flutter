@@ -6,7 +6,7 @@
 cd app
 flutter build ios --release
 xcrun devicectl device install app --device "$DEVICE" build/ios/iphoneos/Runner.app
-xcrun devicectl device process launch --device "$DEVICE" com.sheyaln.aac
+xcrun devicectl device process launch --device "$DEVICE" com.wordbridgeaac.app
 ```
 
 Find `$DEVICE`: the CoreDevice UUID, **not** the hardware serial Flutter shows  
@@ -29,7 +29,7 @@ under an actual finger, switch-access hardware.
 
 ```
 The request was denied by service delegate (SBMainWorkspace) for reason:
-Locked ("Unable to launch com.sheyaln.aac because the device was
+Locked ("Unable to launch com.wordbridgeaac.app because the device was
 not, or could not be, unlocked").
 ```
 
@@ -39,7 +39,7 @@ and run the launch again: there is nothing to rebuild:
 ```bash
 xcrun devicectl device process launch \
   --device "$DEVICE" \
-  com.sheyaln.aac
+  com.wordbridgeaac.app
 ```
 
 The launch stays the proof the build arrived, because `devicectl` has been
@@ -101,7 +101,7 @@ Two steps in Xcode, once:
 
 1. **Runner** target → **Signing & Capabilities** → **+ Capability** →
    **iCloud** → tick **iCloud Documents**, and add the container
-   `iCloud.com.sheyaln.aac`. Xcode writes `CODE_SIGN_ENTITLEMENTS` for you; if
+   `iCloud.com.wordbridgeaac.app`. Xcode writes `CODE_SIGN_ENTITLEMENTS` for you; if
    it creates a second entitlements file, point the setting back at
    `Runner/Runner.entitlements` so the container ids match this repository.
 2. Rebuild. A paid account is required — the iCloud capability is not available

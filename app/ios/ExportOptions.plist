@@ -9,7 +9,7 @@
   <string>app-store-connect</string>
 
   <key>teamID</key>
-  <string>98GHT62M9Q</string>
+  <string>SBW69VL93Y</string>
 
   <!-- Let Xcode make and renew the distribution profile rather than pinning a
        name that expires and takes the build with it. -->

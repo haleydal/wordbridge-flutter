@@ -103,7 +103,7 @@
 	     dated snapshots is what the backups screen lists. -->
 	<key>NSUbiquitousContainers</key>
 	<dict>
-		<key>iCloud.com.sheyaln.aac</key>
+		<key>iCloud.com.wordbridgeaac.app</key>
 		<dict>
 			<key>NSUbiquitousContainerIsDocumentScopePublic</key>
 			<true/>
