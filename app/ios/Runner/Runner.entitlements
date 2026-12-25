@@ -15,7 +15,7 @@
 	     in", which is the honest state and not a crash. -->
 	<key>com.apple.developer.icloud-container-identifiers</key>
 	<array>
-		<string>iCloud.com.sheyaln.aac</string>
+		<string>iCloud.com.wordbridgeaac.app</string>
 	</array>
 	<key>com.apple.developer.icloud-services</key>
 	<array>
@@ -23,7 +23,7 @@
 	</array>
 	<key>com.apple.developer.ubiquity-container-identifiers</key>
 	<array>
-		<string>iCloud.com.sheyaln.aac</string>
+		<string>iCloud.com.wordbridgeaac.app</string>
 	</array>
 </dict>
 </plist>

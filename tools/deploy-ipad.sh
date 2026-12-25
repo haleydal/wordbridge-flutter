@@ -6,7 +6,7 @@
 set -euo pipefail
 
 DEVICE="${DEVICE:-17098DA6-61DE-5465-9EA0-34CE0782F3C9}"
-BUNDLE_ID=com.sheyaln.aac
+BUNDLE_ID=com.wordbridgeaac.app
 
 # Resolved before the `cd`, because `$0` is relative and stops meaning anything
 # the moment the working directory moves.

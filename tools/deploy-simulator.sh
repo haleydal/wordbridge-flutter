@@ -17,7 +17,7 @@ set -euo pipefail
 # you the screen is too small, which reads as a bug in the board.
 DEVICE="${DEVICE:-wordbridge-13}"
 DEVICE_TYPE="${DEVICE_TYPE:-iPad Pro 13-inch (M5)}"
-BUNDLE_ID=com.sheyaln.aac
+BUNDLE_ID=com.wordbridgeaac.app
 
 MODE=debug
 if [ "${1:-}" = "--release" ]; then MODE=release; fi
